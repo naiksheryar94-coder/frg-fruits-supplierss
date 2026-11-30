@@ -20,5 +20,8 @@ jobs:
           flutter create --platforms=android --project-name frg_supply_receipts --org in.frg tmp_app
           cp -r tmp_app/android ./android
       - run: flutter pub get
-      - run: flutter build apk --release
+      - run: flutter build apk --debug
       - uses: actions/upload-artifact@v4
+        with:
+          name: frg-supply-receipts-apk
+          path: build/app/outputs/flutter-apk/app-debug.apk

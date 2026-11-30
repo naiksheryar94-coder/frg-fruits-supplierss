@@ -1,0 +1,16 @@
+name: frg_supply_receipts
+description: FRG Fruits Supplier - delivery receipts with photo, shared on WhatsApp
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  share_plus: ^10.1.4
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  path: ^1.9.0
+flutter:
+  uses-material-design: true
